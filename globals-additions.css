@@ -1,0 +1,78 @@
+/* ============================================================
+   TAMBAHKAN BLOK INI KE PALING BAWAH app/globals.css
+   (animasi tambahan untuk redesign login & register - lebih ramai)
+   Blok animasi lama (auth-float, auth-flicker, auth-fade-in-up)
+   JANGAN dihapus, tetap dipakai.
+   ============================================================ */
+
+@keyframes auth-drift-rotate {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.9;
+  }
+  90% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(440px) rotate(180deg);
+    opacity: 0;
+  }
+}
+
+@keyframes auth-sparkle-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes auth-glow-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes auth-badge-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.4) rotate(-15deg);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.08) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-6deg);
+  }
+}
+
+.animate-auth-drift-rotate {
+  animation: auth-drift-rotate linear infinite;
+}
+
+.animate-auth-sparkle-twinkle {
+  animation: auth-sparkle-twinkle ease-in-out infinite;
+}
+
+.animate-auth-glow-pulse {
+  animation: auth-glow-pulse 5s ease-in-out infinite;
+}
+
+.animate-auth-badge-pop {
+  animation: auth-badge-pop 0.7s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
